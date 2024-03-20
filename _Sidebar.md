@@ -3,4 +3,4 @@
 
 [Instalaciones](Instalaciones)
 
-### footer
+[informacion](contacto)
