@@ -1,4 +1,2 @@
 Hi im footer
 
-PARA IFNORMACION 
-[CONTACTAME](Contact)
