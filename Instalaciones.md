@@ -1,4 +1,4 @@
-### instalaciones a seguir 
+### instalaciones a seguir para echar andar
 1. clonar
 2. Dependences installa
 3. npn install
