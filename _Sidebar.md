@@ -3,4 +3,4 @@
 
 [Instalaciones](Instalaciones)
 
-[informacion](contacto)
+[informacion](contact)
