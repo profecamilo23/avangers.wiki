@@ -7,3 +7,7 @@ Hola esta es al wiki del curso de github  git
 Medios de contacto
 
 [Contacto](https://github.com/TylerCamilo/avangers/wiki/Contact)
+
+Instalacion del proyecto
+
+[Instalacion](https://github.com/TylerCamilo/avangers/wiki/Instalaciones)
